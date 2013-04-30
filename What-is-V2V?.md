@@ -5,8 +5,7 @@ V2V is a software to manage blood related information from the point of donation
 
 The software is being developed at Georgia Tech as part of the C4G program in collaboration with Centers for Disease Control and Prevention (CDC), Safe Blood for Africa (SBFA) and the participating countries of Africa.
 
-# Video Introduction to V2V
-[http://www.youtube.com/watch?v=O_zIIXepPHc](YouTube Video) on V2V
+# [Video Introduction to V2V] (http://www.youtube.com/watch?v=O_zIIXepPHc)
 
 ## Problems related to blood supply in Africa
 * Unsafe blood can lead to disease transmissions
@@ -15,7 +14,7 @@ The software is being developed at Georgia Tech as part of the C4G program in co
 * Shortage of blood
 * Many countries of Africa depend on paper based systems to track the movement of blood through the blood processing chain
 
-[http://www.who.int/mediacentre/factsheets/fs279/en/index.html](This factsheet) from WHO discusses the problems related to blood safety and availability in greater detail.
+[This factsheet] (http://www.who.int/mediacentre/factsheets/fs279/en/index.html) from WHO discusses the problems related to blood safety and availability in greater detail.
 
 ## Challenges
  * 

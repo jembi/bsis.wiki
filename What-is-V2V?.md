@@ -14,7 +14,19 @@ The software is being developed at Georgia Tech as part of the C4G program in co
 * Shortage of blood
 * Many countries of Africa depend on paper based systems to track the movement of blood through the blood processing chain
 
-[This factsheet] (http://www.who.int/mediacentre/factsheets/fs279/en/index.html) from WHO discusses the problems related to blood safety and availability in greater detail.
+[This factsheet] (http://www.who.int/mediacentre/factsheets/fs279/en/index.html) from WHO discusses the problems related to blood safety and availability specifically the developing countries of Africa in greater detail.
 
 ## Challenges
- * 
+ * Transitioning from a paper based system to a computer based system can take time and experience
+ * Varying blood processing practices across different countries
+ * Unreliable Internet connectivity
+ * Developing intuitive and easy-to-use admin. Cannot depend on an onsite admin to configure databases.
+
+## Solution
+The challenges listed above have influenced the design of V2V and the following design features have resulted.
+ * Develop a browser based but locally deployable solution to avoid dependence on Internet
+ * Smaller upgrade package size to allow 
+ * Make features configurable so that blood processing centers can turn them on/off based on their current practice
+ * A single installer which installs and configures all dependencies like Java, MySQL, Apache Tomcat etc. to make first time configuration simple.
+
+Many other design decisions in the future will be influenced by the same parameters.

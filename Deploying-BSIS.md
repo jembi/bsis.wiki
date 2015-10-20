@@ -73,3 +73,25 @@ bash update-backend.sh
 ```
 
 If you want to deploy a different branch you can pass the branch name as the first parameter to the script e.g. `bash update-backend.sh my-branch`.
+
+## Configure email
+
+Email needs to be configured for the "Forgot Password" functionality to work. To configure the email settings follow the steps below:
+
+Open the `email.properties` file located at `/opt/bsis/src/email.properties` for editing.
+
+```bash
+nano /opt/bsis/src/email.properties
+```
+
+Set up the SMTP credentials that you have for sending emails. The simplest way to do this is to create a Gmail account and simply add the username and password for that account as the `smtp.auth.username` and `smtp.auth.password` properties respectively. Alternatively, if you use a different service for SMTP you will also need to update the `smtp.host` and `smtp.port` properties with the details that the service provides.
+
+After editing the file the SMTP properties should look something like:
+```ini
+smtp.host=smtp.example.com
+smtp.port=25
+smtp.auth.username=example
+smtp.auth.password=exampleP4ssw0rd
+```
+
+Once you have saved the file you will need to redeploy the backend so that the changes can take effect. This can be done by following the "Update the backend" steps above.

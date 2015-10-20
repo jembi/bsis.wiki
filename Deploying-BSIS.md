@@ -2,19 +2,19 @@
 
 ## Known Issues
 
-The scripts may fail if the server that they are running on does not have enough memory. The Grunt and Maven builds are the steps which require the most memory. 2GB should be sufficient, but depending on what else is running you may need more than this. If you have less than 2GB you may need to set up swap https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-14-04.
+* The scripts may fail if the server that they are running on does not have enough memory. The Grunt and Maven builds are the steps which require the most memory. 2GB should be sufficient, but depending on what else is running you may need more than this. If you have less than 2GB you may need to set up swap https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-14-04.
 
-If you have already set up Tomcat and deployed BSIS you will need to remove the existing BSIS webapp from the Tomcat webapps directory. You can do this by running `rm -r /var/lib/tomcat7/webapps/bsis*`.
+* If you have already set up Tomcat and deployed BSIS you will need to remove the existing BSIS webapp from the Tomcat webapps directory. You can do this by running `rm -r /var/lib/tomcat7/webapps/bsis*`.
 
-It is possible that Tomcat might hang during startup due to a lack of entropy in the system. If you run into this issue you can generate entropy by running the following commands:
-```bash
-sudo apt-get install rng-tools
-sudo rngd -r /dev/urandom
-```
+* It is possible that Tomcat might hang during startup due to a lack of entropy in the system. If you run into this issue you can generate entropy by running the following commands:
+  ```bash
+  sudo apt-get install rng-tools
+  sudo rngd -r /dev/urandom
+  ```
 
 ## Set up BSIS
 
-### Download and run the script to provision the BSIS backend
+### 1. Download and run the script to provision the BSIS backend
 
 ```bash
 # Download
@@ -23,7 +23,7 @@ curl -sL https://raw.githubusercontent.com/jembi/bsis/master/infrastructure/depl
 bash provision-backend.sh
 ```
 
-### Download and run the script to provision the BSIS frontend
+### 2. Download and run the script to provision the BSIS frontend
 
 ```bash
 # Download
@@ -32,7 +32,7 @@ curl -sL https://raw.githubusercontent.com/jembi/bsis-frontend/master/infrastruc
 bash provision-frontend.sh
 ```
 
-### Configure server settings
+### 3. Configure server settings
 
 Edit the config file and change the `apiHost` from `localhost` to the VM's IP address:
 ```bash
@@ -41,7 +41,7 @@ nano /opt/bsis-frontend/app/config/config.json
 
 Exit nano with ctrl+x
 
-### Update the frontend
+### 4. Update the frontend
 
 ```bash
 # Download the update script

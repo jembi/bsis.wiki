@@ -27,7 +27,7 @@ bash provision-backend.sh
 
 ```bash
 # Download
-curl -sL https://raw.githubusercontent.com/jembi/bsis-frontend/master/infrastructure/deployment/env/provision.sh?token=ANAcQm6dFJ794_FsmwZWpTYiHxptJNf9ks5XBmEawA%3D%3D > provision-frontend.sh
+curl -sL https://raw.githubusercontent.com/jembi/bsis-frontend/master/infrastructure/deployment/env/provision.sh?token=ANAcQrrebLwxVSHnI1XinmpoBjb65v-Iks5XENRlwA%3D%3D > provision-frontend.sh
 # Run
 bash provision-frontend.sh
 ```

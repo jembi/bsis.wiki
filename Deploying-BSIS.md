@@ -61,7 +61,7 @@ Run the update script which was downloaded as part of the setup steps above:
 bash update-frontend.sh
 ```
 
-If you want to deploy a different branch you can pass the branch name as the first parameter to the script e.g. `bash update-frontend.sh my-branch`.
+If you want to deploy a different branch or tag you can pass the reference as the first parameter to the script e.g. `bash update-frontend.sh my-branch`.
 
 ### Update the backend
 
@@ -72,7 +72,7 @@ curl -sL https://raw.githubusercontent.com/jembi/bsis/master/infrastructure/depl
 bash update-backend.sh
 ```
 
-If you want to deploy a different branch you can pass the branch name as the first parameter to the script e.g. `bash update-backend.sh my-branch`.
+If you want to deploy a different branch or tag you can pass the reference as the first parameter to the script e.g. `bash update-backend.sh v1.0`.
 
 ## Configure email
 

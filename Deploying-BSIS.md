@@ -45,7 +45,7 @@ Exit nano with ctrl+x
 
 ```bash
 # Download the update script
-curl -sL https://raw.githubusercontent.com/jembi/bsis-frontend/master/infrastructure/deployment/env/update.sh?token=ANAcQqplunLU6N0e3wGV9BJ2yPkwM3D5ks5XEMxMwA%3D%3D > update-frontend.sh
+curl -sL https://raw.githubusercontent.com/jembi/bsis-frontend/master/infrastructure/deployment/env/update.sh > update-frontend.sh
 # Run
 bash update-frontend.sh
 ```

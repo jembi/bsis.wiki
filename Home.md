@@ -1,1 +1,3 @@
-Welcome to the V2V wiki!
+Welcome to the BSIS wiki.
+
+[Deploying BSIS](https://github.com/jembi/bsis/wiki/Deploying-BSIS)
